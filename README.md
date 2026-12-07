@@ -4,7 +4,8 @@
 Aether is a window manager for Linux that uses a canvas system as its core concept, which will be extremely convenient for developers, programmers, and artists (I think).
 
 # Status
-Well.. I've finished looking into it. It turned out to be way harder than I expected, so the development is going to be delayed for.. an indefinite period. But I'm starting to actually write the code!
+Yeah, I kinda bullshitted a bit.
+I ran into an issue with my development environment, so I’ll have to finish up `fedora-bootstrap-Moonshine` first, and then I’ll get back to this project.
 ![FirstTry](screenshot.jpg)
 # Roadmap
 There's a lot I want to implement, but for now I'll highlight a few goals, big or small. (The roadmap is subject to change)
